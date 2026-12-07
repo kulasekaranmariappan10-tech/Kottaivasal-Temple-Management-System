@@ -1,0 +1,595 @@
+/* =====================================
+   KOTTAIVASAL KARUPPASAMY TEMPLE
+   PREMIUM GOLD PUBLIC WEBSITE
+===================================== */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.public-site {
+  width: 100%;
+  min-height: 100vh;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #30220e;
+  background: #fffdf8;
+  overflow-x: hidden;
+}
+
+.public-site a {
+  text-decoration: none;
+}
+
+/* =====================================
+   HEADER
+===================================== */
+
+.public-header {
+  width: 100%;
+  min-height: 85px;
+  padding: 15px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  background: #241707;
+  color: #fff;
+  border-bottom: 2px solid #c99a35;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.public-logo {
+  color: #f5cc72;
+  font-size: 23px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  white-space: nowrap;
+}
+
+.public-logo span {
+  display: block;
+  font-size: 11px;
+  color: #fff;
+  letter-spacing: 2px;
+  margin-top: 5px;
+}
+
+.public-header nav {
+  display: flex;
+  align-items: center;
+  gap: 27px;
+}
+
+.public-header nav a {
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.public-header nav a:hover {
+  color: #f4c75e;
+}
+
+.donate-btn {
+  padding: 12px 22px;
+  background: linear-gradient(135deg, #f6d47b, #bd8420);
+  color: #291b08;
+  font-weight: 800;
+  border-radius: 30px;
+  transition: 0.3s;
+  white-space: nowrap;
+}
+
+.donate-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 18px #d6a43d55;
+}
+
+/* =====================================
+   HERO SECTION
+===================================== */
+
+.public-hero {
+  min-height: 590px;
+  padding: 100px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+  background:
+    radial-gradient(circle at center, #78501c 0%, #3c260d 48%, #1c1207 100%);
+  color: white;
+}
+
+.public-hero::before {
+  content: "🛕";
+  position: absolute;
+  font-size: 180px;
+  opacity: 0.07;
+  right: 8%;
+  bottom: 20px;
+}
+
+.hero-content {
+  max-width: 850px;
+  position: relative;
+  z-index: 1;
+}
+
+.hero-label {
+  color: #f4ce78;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 25px;
+}
+
+.hero-content h1 {
+  font-size: clamp(38px, 6vw, 70px);
+  line-height: 1.2;
+  font-weight: 900;
+  color: #f8d88c;
+  letter-spacing: 2px;
+}
+
+.hero-content h1 span {
+  display: block;
+  color: #fff;
+  font-size: clamp(25px, 4vw, 42px);
+  margin-top: 15px;
+}
+
+.hero-content > p:not(.hero-label) {
+  font-size: 18px;
+  line-height: 1.9;
+  color: #f6ead1;
+  margin: 28px 0;
+}
+
+.hero-btn {
+  display: inline-block;
+  padding: 15px 32px;
+  border-radius: 35px;
+  background: linear-gradient(135deg, #f8d77d, #c18a29);
+  color: #281a07;
+  font-weight: 800;
+  transition: 0.3s;
+}
+
+.hero-btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px #e5b94c55;
+}
+
+/* =====================================
+   COMMON SECTION
+===================================== */
+
+.section-label {
+  color: #b17b1e;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  margin-bottom: 12px;
+}
+
+.public-about,
+.public-services,
+.public-contact {
+  padding: 85px 9%;
+  text-align: center;
+}
+
+.public-about h2,
+.public-services h2,
+.public-contact h2 {
+  color: #67420d;
+  font-size: 34px;
+  margin-bottom: 25px;
+}
+
+.public-about > p:not(.section-label) {
+  max-width: 850px;
+  margin: 12px auto;
+  color: #665d50;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+/* =====================================
+   SERVICES
+===================================== */
+
+.public-services {
+  background: #f8f0df;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+  margin-top: 45px;
+}
+
+.service-card {
+  padding: 35px 22px;
+  background: white;
+  border-radius: 16px;
+  border: 1px solid #ead6a8;
+  box-shadow: 0 5px 20px #6c4a1610;
+  transition: 0.3s;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px #6c4a1620;
+  border-color: #c79737;
+}
+
+.service-card span {
+  display: block;
+  font-size: 40px;
+  margin-bottom: 18px;
+}
+
+.service-card h3 {
+  color: #79500f;
+  font-size: 19px;
+  margin-bottom: 12px;
+}
+
+.service-card p {
+  color: #766b5b;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* =====================================
+   FESTIVALS
+===================================== */
+
+.public-festivals {
+  padding: 85px 8%;
+  text-align: center;
+  background: linear-gradient(135deg, #fffaf0, #f5e8c8);
+}
+
+.public-festivals h2 {
+  color: #68430b;
+  font-size: 36px;
+  margin: 12px 0;
+}
+
+.public-festivals > p {
+  color: #80602c;
+  line-height: 1.8;
+}
+
+.festival-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.festival-card {
+  background: #fff;
+  padding: 30px 24px;
+  border-radius: 18px;
+  border: 1px solid #e8cf91;
+  box-shadow: 0 8px 25px #69491119;
+  transition: transform 0.3s, box-shadow 0.3s;
+  text-align: center;
+}
+
+.festival-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px #6949112e;
+}
+
+.festival-icon {
+  display: inline-block;
+  font-size: 38px;
+  margin-bottom: 12px;
+}
+
+.festival-card h3 {
+  color: #754900;
+  font-size: 22px;
+  margin: 10px 0;
+}
+
+.festival-card h4 {
+  color: #a36d13;
+  font-size: 19px;
+  margin-bottom: 18px;
+}
+
+.festival-card p {
+  color: #555;
+  line-height: 1.7;
+  margin: 10px 0;
+  font-size: 14px;
+}
+
+.festival-status {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 8px 20px;
+  border-radius: 25px;
+  background: #fff0c7;
+  color: #855600;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+/* =====================================
+   DONATION
+===================================== */
+
+.public-donate {
+  padding: 85px 8%;
+  text-align: center;
+  background: linear-gradient(135deg, #3b250b, #211507);
+  color: white;
+}
+
+.public-donate h2 {
+  color: #f4cd75;
+  font-size: 36px;
+  margin-bottom: 22px;
+}
+
+.public-donate p {
+  color: #f5ead5;
+  font-size: 16px;
+  line-height: 1.9;
+  margin: 10px auto;
+}
+
+.donate-note {
+  max-width: 650px;
+  padding: 15px;
+  margin-top: 25px !important;
+  border: 1px solid #a77b2d;
+  border-radius: 10px;
+  color: #f5d995 !important;
+  font-size: 14px !important;
+}
+
+/* =====================================
+   CONTACT
+===================================== */
+
+.public-contact {
+  background: #fffdf8;
+}
+
+.public-contact p {
+  max-width: 700px;
+  margin: auto;
+  color: #706453;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+
+.public-footer {
+  padding: 35px 8%;
+  text-align: center;
+  background: #211507;
+  border-top: 2px solid #c99a35;
+}
+
+.public-footer h3 {
+  color: #f5d17e;
+  font-size: 21px;
+  margin-bottom: 12px;
+}
+
+.public-footer p {
+  color: #d6c6a8;
+  font-size: 13px;
+}
+
+/* =====================================
+   AI CHAT BUTTON
+===================================== */
+
+.public-ai-button {
+  position: fixed;
+  right: 25px;
+  bottom: 25px;
+  z-index: 1500;
+  padding: 16px 24px;
+  border: none;
+  border-radius: 40px;
+  background: linear-gradient(135deg, #f5d47e, #bd8420);
+  color: #281a07;
+  font-size: 15px;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 5px 20px #0003;
+  transition: 0.3s;
+}
+
+.public-ai-button:hover {
+  transform: translateY(-5px);
+}
+
+/* =====================================
+   AI CHAT PANEL
+===================================== */
+
+.public-ai-panel {
+  position: fixed;
+  right: 25px;
+  bottom: 95px;
+  width: min(380px, calc(100vw - 30px));
+  height: 500px;
+  max-height: 70vh;
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  z-index: 1499;
+  box-shadow: 0 10px 40px #0004;
+  border: 1px solid #d8b45e;
+}
+
+.close-ai {
+  position: absolute;
+  right: 10px;
+  top: 10px;
+  z-index: 10;
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: 50%;
+  background: #5b3a0c;
+  color: white;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+/* =====================================
+   RESPONSIVE TABLET
+===================================== */
+
+@media (max-width: 1000px) {
+  .public-header {
+    padding: 15px 4%;
+  }
+
+  .public-header nav {
+    gap: 15px;
+  }
+
+  .service-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* =====================================
+   RESPONSIVE MOBILE
+===================================== */
+
+@media (max-width: 700px) {
+  .public-header {
+    flex-direction: column;
+    padding: 18px 15px;
+    gap: 16px;
+  }
+
+  .public-header nav {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+
+  .public-header nav a {
+    font-size: 12px;
+  }
+
+  .public-logo {
+    text-align: center;
+  }
+
+  .donate-btn {
+    padding: 10px 20px;
+  }
+
+  .public-hero {
+    min-height: 480px;
+    padding: 75px 6%;
+  }
+
+  .hero-content h1 {
+    font-size: 38px;
+  }
+
+  .hero-content h1 span {
+    font-size: 25px;
+  }
+
+  .hero-content > p:not(.hero-label) {
+    font-size: 15px;
+  }
+
+  .public-about,
+  .public-services,
+  .public-contact {
+    padding: 60px 6%;
+  }
+
+  .public-about h2,
+  .public-services h2,
+  .public-contact h2,
+  .public-donate h2,
+  .public-festivals h2 {
+    font-size: 27px;
+  }
+
+  .service-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .public-festivals {
+    padding: 60px 5%;
+  }
+
+  .festival-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .public-donate {
+    padding: 60px 6%;
+  }
+
+  .public-ai-button {
+    right: 15px;
+    bottom: 15px;
+    padding: 13px 18px;
+  }
+
+  .public-ai-panel {
+    right: 10px;
+    bottom: 80px;
+    width: calc(100vw - 20px);
+  }
+}
+
+/* =====================================
+   SMALL MOBILE
+===================================== */
+
+@media (max-width: 380px) {
+  .hero-content h1 {
+    font-size: 31px;
+  }
+
+  .hero-content h1 span {
+    font-size: 21px;
+  }
+
+  .public-logo {
+    font-size: 19px;
+  }
+
+  .public-header nav {
+    gap: 10px;
+  }
+}
